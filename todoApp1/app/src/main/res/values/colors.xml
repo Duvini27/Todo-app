@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lightred">#F3766D</color>
+    <color name="background">#FFFFFF</color>
+    <color name="white">#ffffff</color>
+    <color name="gray">#2F3645</color>
+    <color name="red">#D81608</color>
+    <color name="black">#000000</color>
+    <color name="toggle">#D81608</color>
+
+<!--    <color name="background_notnight">#FFFFFF</color>-->
+<!--    <color name="cards_notnight">#7875BF</color>-->
+<!--    <color name="buttons_notnight">#423D99</color>-->
+</resources>
